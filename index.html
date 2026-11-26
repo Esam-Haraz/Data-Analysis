@@ -1,79 +1,28 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" dir="ltr" data-site="data">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Single Site Config Block (Base URL, Navigation Graph & Contact Routing) -->
-  <script>
-    window.SITE_CONFIG = {
-      baseUrl: "https://esam-haraz.github.io/Data-Analysis/",
-      currentSiteId: "data",
-      sitesGraph: [
-        { id: "hub",           labelEn: "Services Hub",  labelAr: "المركز الرئيسي",   url: "https://esam-haraz.github.io/hub/" },
-        { id: "desktop-tools", labelEn: "Desktop Tools", labelAr: "أدوات سطح المكتب", url: "https://esam-haraz.github.io/Desktop-Tools/" },
-        { id: "data",          labelEn: "Data Analysis", labelAr: "تحليل البيانات",   url: "./" },
-        { id: "portfolio",     labelEn: "Portfolio",     labelAr: "معرض الأعمال",     url: "https://esam-haraz.github.io/portfolio/" }
-      ],
-      hubContactUrl: "https://esam-haraz.github.io/hub/#contact",
-      email: "esamv20@gmail.com",
-      linkedinUrl: "https://www.linkedin.com/in/esam-haraz-459925402"
-    };
-  </script>
-
-  <!-- Primary SEO & Canonical Metadata -->
-  <title>Data Analysis Portfolio — Esam Haraz</title>
-  <meta name="description" content="Data analysis case studies by Esam Haraz covering supply chain logistics, HR attrition, and retail sales using SQL, Excel, and Power BI.">
-  <meta name="author" content="Esam Haraz">
-  <link rel="canonical" id="meta-canonical" href="https://esam-haraz.github.io/Data-Analysis/">
-
-  <!-- Open Graph & Social Sharing Metadata -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14111C">
+  <title>Data Analysis Case Studies — Esam Haraz</title>
+  <meta name="description" content="Practical data analysis case studies in supply chain logistics, employee attrition, and pizza sales, using SQL, Excel, and Power BI.">
+  <link rel="canonical" href="https://esam-haraz.github.io/Data-Analysis/">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:locale:alternate" content="ar_EG">
-  <meta property="og:title" content="Data Analysis Portfolio — Esam Haraz">
-  <meta property="og:description" content="Practical data analysis case studies in Logistics, HR, and Retail built with SQL, Excel, and Power BI on public Kaggle datasets.">
-  <meta property="og:url" id="meta-og-url" content="https://esam-haraz.github.io/Data-Analysis/">
-  <meta property="og:image" id="meta-og-image" content="https://esam-haraz.github.io/Data-Analysis/assets/og-cover.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:title" content="Data Analysis Case Studies — Esam Haraz">
+  <meta property="og:description" content="From raw datasets to clear findings: explore practical analytics projects in logistics, people, and retail.">
+  <meta property="og:image" content="https://esam-haraz.github.io/Data-Analysis/assets/og-cover.png">
+  <meta property="og:url" content="https://esam-haraz.github.io/Data-Analysis/">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Data Analysis Portfolio — Esam Haraz">
-  <meta name="twitter:description" content="Practical data analysis case studies in Logistics, HR, and Retail built with SQL, Excel, and Power BI.">
-  <meta name="twitter:image" id="meta-twitter-image" content="https://esam-haraz.github.io/Data-Analysis/assets/og-cover.png">
-
-  <!-- Sync Canonical & OG URLs dynamically from SITE_CONFIG.baseUrl -->
-  <script>
-    (function () {
-      var base = (window.SITE_CONFIG && window.SITE_CONFIG.baseUrl) || "https://esam-haraz.github.io/Data-Analysis/";
-      if (!base.endsWith("/")) base += "/";
-      var canonical = document.getElementById("meta-canonical");
-      var ogUrl = document.getElementById("meta-og-url");
-      var ogImg = document.getElementById("meta-og-image");
-      var twImg = document.getElementById("meta-twitter-image");
-      if (canonical) canonical.setAttribute("href", base);
-      if (ogUrl) ogUrl.setAttribute("content", base);
-      if (ogImg) ogImg.setAttribute("content", base + "assets/og-cover.png");
-      if (twImg) twImg.setAttribute("content", base + "assets/og-cover.png");
-    })();
-  </script>
-
-  <!-- Inline Vector Favicon (Pipeline Amber #FFB020) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='12' fill='%230D1F1A' stroke='%23FFB020' stroke-width='3'/%3E%3Crect x='16' y='34' width='8' height='16' rx='4' fill='%23FFB020'/%3E%3Crect x='28' y='24' width='8' height='26' rx='4' fill='%23FFB020'/%3E%3Crect x='40' y='15' width='8' height='35' rx='4' fill='%23FFB020'/%3E%3C/svg%3E">
-
-  <!-- Google Fonts: Bricolage Grotesque, Instrument Sans, DM Mono & IBM Plex Sans Arabic -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='16' fill='%2314111C' stroke='%23B59ADC' stroke-width='3'/%3E%3Cpath d='M16 44V32h8v12m5 0V22h8v22m5 0V14h8v30' fill='none' stroke='%23C1ADE9' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <!-- Shared Design System v1.1 -->
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/projects/ds.css">
   <script src="./assets/projects/ds.js" defer></script>
 </head>
 <body>
-  <a href="#main-content" class="ds-skip-link" data-i18n="skipToMain">Skip to main content</a>
+  <a class="ds-skip-link" href="#main-content" data-i18n="skip">Skip to main content</a>
 
-  <!-- Circular Language Transition Curtain (Wipe Motion) -->
   <div class="ds-curtain" id="ds-curtain" aria-hidden="true">
     <div class="ds-curtain-layer ds-curtain-outer" id="ds-curtain-outer"></div>
     <div class="ds-curtain-layer ds-curtain-inner" id="ds-curtain-inner">
@@ -82,514 +31,191 @@
     </div>
   </div>
 
-  <!-- Site Header with Mini Node-Graph Navigation & Mobile (<480px) Dropdown -->
   <header class="ds-header">
-    <a href="./" class="ds-brand">
+    <a href="./" class="ds-brand" aria-label="Data Analysis home">
       <span class="ds-brand-mark" aria-hidden="true"></span>
-      <span data-i18n="brandName">Esam Haraz</span>
+      <span>Fieldnotes<span aria-hidden="true"> / </span><span data-i18n="brand">Data</span></span>
     </a>
-
-    <!-- Desktop & Tablet Mini Node-Graph (Static fallback included for No-JS) -->
-    <nav class="ds-mini-graph" id="ds-mini-graph" aria-label="Sites network navigation">
-      <a href="https://esam-haraz.github.io/hub/" class="ds-mini-node">
-        <span class="ds-mini-dot" aria-hidden="true"></span>
-        <span>Services Hub</span>
-      </a>
+    <nav class="ds-mini-graph" id="ds-mini-graph" aria-label="Site network">
+      <a href="https://esam-haraz.github.io/hub/" class="ds-mini-node"><span class="ds-mini-dot" aria-hidden="true"></span><span>Services Hub</span></a>
       <span class="ds-mini-edge" aria-hidden="true"></span>
-      <a href="https://esam-haraz.github.io/Desktop-Tools/" class="ds-mini-node">
-        <span class="ds-mini-dot" aria-hidden="true"></span>
-        <span>Desktop Tools</span>
-      </a>
+      <a href="https://esam-haraz.github.io/Desktop-Tools/" class="ds-mini-node"><span class="ds-mini-dot" aria-hidden="true"></span><span>Desktop Tools</span></a>
       <span class="ds-mini-edge" aria-hidden="true"></span>
-      <a href="./" class="ds-mini-node is-current" aria-current="page">
-        <span class="ds-mini-dot" aria-hidden="true"></span>
-        <span>Data Analysis</span>
-      </a>
+      <a href="./" class="ds-mini-node is-current" aria-current="page"><span class="ds-mini-dot" aria-hidden="true"></span><span>Data Analysis</span></a>
       <span class="ds-mini-edge" aria-hidden="true"></span>
-      <a href="https://esam-haraz.github.io/portfolio/" class="ds-mini-node">
-        <span class="ds-mini-dot" aria-hidden="true"></span>
-        <span>Portfolio</span>
-      </a>
+      <a href="https://esam-haraz.github.io/portfolio/" class="ds-mini-node"><span class="ds-mini-dot" aria-hidden="true"></span><span>Portfolio</span></a>
     </nav>
-
-    <!-- Mobile (<480px) Compact Dropdown Switcher -->
-    <div class="ds-nav-dropdown" id="ds-nav-dropdown">
-      <button type="button"
-              class="ds-nav-dropdown-btn"
-              id="ds-nav-dropdown-btn"
-              aria-expanded="false"
-              aria-controls="ds-nav-dropdown-menu">
-        Data ▾
-      </button>
-      <div class="ds-nav-dropdown-menu" id="ds-nav-dropdown-menu" role="menu">
-        <a href="https://esam-haraz.github.io/hub/" role="menuitem">Services Hub ↗</a>
-        <a href="https://esam-haraz.github.io/Desktop-Tools/" role="menuitem">Desktop Tools ↗</a>
-        <a href="./" class="is-current" aria-current="page" role="menuitem">Data Analysis ●</a>
-        <a href="https://esam-haraz.github.io/portfolio/" role="menuitem">Portfolio ↗</a>
-      </div>
-    </div>
-
-    <!-- Theme & Language Controls -->
     <div class="ds-header-controls">
-      <button type="button" class="ds-icon-btn" id="ds-theme-toggle" aria-pressed="false" aria-label="Switch to dark mode">
-        <span data-theme-label>Dark</span>
-      </button>
-      <button type="button" class="ds-icon-btn" id="ds-lang-toggle" aria-label="التبديل إلى اللغة العربية">
-        عربي
-      </button>
+      <button type="button" class="ds-icon-btn" id="ds-theme-toggle" aria-pressed="false" aria-label="Switch theme"><span data-theme-label>Dark</span></button>
+      <button type="button" class="ds-icon-btn" id="ds-lang-toggle" aria-label="Switch language to Arabic">عربي</button>
     </div>
+    <div class="ds-nav-dropdown" aria-hidden="true"></div>
   </header>
-
-  <!-- Thin Top Scroll Progress Bar -->
-  <div class="ds-top-progress" aria-hidden="true">
-    <div class="ds-top-progress-fill"></div>
-  </div>
+  <div class="ds-top-progress" aria-hidden="true"><div class="ds-top-progress-fill"></div></div>
 
   <main id="main-content">
-    <!-- ======================================================================
-         HERO & RADIAL SPIDER NETWORK GRAPH
-         ====================================================================== -->
-    <section class="ds-section" aria-labelledby="hub-hero-title">
-      <div class="ds-container">
-        <div class="ds-spider-wrap">
-          <div class="ds-spider-canvas" id="ds-spider-canvas">
-
-            <!-- Concentric SVG Rings & Animated Connectors (Desktop) -->
-            <svg class="ds-spider-svg" id="ds-spider-svg" aria-hidden="true">
-              <circle class="ds-spider-ring" cx="500" cy="240" r="160"></circle>
-              <circle class="ds-spider-ring" cx="500" cy="240" r="290"></circle>
-              <circle class="ds-spider-ring" cx="500" cy="240" r="420"></circle>
-
-              <path class="ds-spider-edge-base" data-edge="0" d=""></path>
-              <path class="ds-spider-edge-fill" data-edge="0" d=""></path>
-
-              <path class="ds-spider-edge-base" data-edge="1" d=""></path>
-              <path class="ds-spider-edge-fill" data-edge="1" d=""></path>
-
-              <path class="ds-spider-edge-base" data-edge="2" d=""></path>
-              <path class="ds-spider-edge-fill" data-edge="2" d=""></path>
-            </svg>
-
-            <!-- Central Topic Node -->
-            <div class="ds-spider-center" id="ds-spider-center">
-              <div class="ds-chips-row" style="justify-content: center; margin-block-end: var(--space-3);">
-                <span class="ds-chip" data-i18n="practiceChip">Practice projects · public Kaggle datasets</span>
-              </div>
-              <h1 id="hub-hero-title" style="font-size: var(--text-hero); line-height: 1.15; margin-block-end: var(--space-3);" data-i18n="heroTitle">
-                Data Analysis
-              </h1>
-              <p style="color: var(--ink-muted); margin-inline: auto;" data-i18n="heroLead">
-                End-to-end data cleaning, SQL querying, and dashboard reporting across logistics, human resources, and retail operations. Select any connected node to inspect the full methodology, charts, and queries.
-              </p>
-            </div>
-
-            <!-- 3 Connected Case Study Nodes (Real <a> links for keyboard & No-JS) -->
-            <div class="ds-spider-branches">
-
-              <!-- Branch 0: Supply Chain -->
-              <a href="./assets/projects/supply-chain/" class="ds-spider-node" data-branch="0">
-                <div>
-                  <div class="ds-spider-node-top" style="margin-block-end: var(--space-2);">
-                    <span class="ds-chip ds-chip-accent" data-i18n="p1Domain">Logistics</span>
-                    <div class="ds-chips-row">
-                      <span class="ds-chip">Excel</span>
-                      <span class="ds-chip">PostgreSQL</span>
-                    </div>
-                  </div>
-                  <h2 class="ds-spider-node-title" data-i18n="p1Title">
-                    Supply Chain &amp; Shipment Deliveries Analysis
-                  </h2>
-                </div>
-
-                <div class="ds-spider-stat" data-i18n="p1Stat">
-                  Stormy weather: 41.45% delays vs 16.02% in cold weather
-                </div>
-
-                <p class="ds-spider-extra" data-i18n="p1Extra">
-                  25,000 shipments evaluated across weather conditions, partner-vehicle pairs, delivery modes, and distance-to-cost scaling.
-                </p>
-
-                <span class="ds-spider-cta" data-i18n="openCaseStudy">Open case study →</span>
-              </a>
-
-              <!-- Branch 1: HR Attrition -->
-              <a href="./assets/projects/hr-attrition/" class="ds-spider-node" data-branch="1">
-                <div>
-                  <div class="ds-spider-node-top" style="margin-block-end: var(--space-2);">
-                    <span class="ds-chip ds-chip-accent" data-i18n="p2Domain">HR</span>
-                    <div class="ds-chips-row">
-                      <span class="ds-chip">SQL</span>
-                      <span class="ds-chip">Excel</span>
-                      <span class="ds-chip">Power BI</span>
-                    </div>
-                  </div>
-                  <h2 class="ds-spider-node-title" data-i18n="p2Title">
-                    IBM HR Analytics: Employee Attrition &amp; Performance
-                  </h2>
-                </div>
-
-                <div class="ds-spider-stat" data-i18n="p2Stat">
-                  Overtime: 31% attrition vs 10% without overtime
-                </div>
-
-                <p class="ds-spider-extra" data-i18n="p2Extra">
-                  1,470 employee records analyzed across overtime load, job roles, monthly income gaps, job satisfaction, and work-life balance.
-                </p>
-
-                <span class="ds-spider-cta" data-i18n="openCaseStudy">Open case study →</span>
-              </a>
-
-              <!-- Branch 2: Pizza Sales -->
-              <a href="./assets/projects/pizza-sales/" class="ds-spider-node" data-branch="2">
-                <div>
-                  <div class="ds-spider-node-top" style="margin-block-end: var(--space-2);">
-                    <span class="ds-chip ds-chip-accent" data-i18n="p3Domain">Retail</span>
-                    <div class="ds-chips-row">
-                      <span class="ds-chip">Excel</span>
-                      <span class="ds-chip">SQL</span>
-                      <span class="ds-chip">Power BI</span>
-                    </div>
-                  </div>
-                  <h2 class="ds-spider-node-title" data-i18n="p3Title">
-                    Pizza Sales Performance &amp; Operations Analytics (2015)
-                  </h2>
-                </div>
-
-                <div class="ds-spider-stat" data-i18n="p3Stat">
-                  $817.86K revenue · 21,350 orders
-                </div>
-
-                <p class="ds-spider-extra" data-i18n="p3Extra">
-                  49,574 pizzas across 21,350 orders segmented by peak operating days, category share, pizza sizes, and top menu items.
-                </p>
-
-                <span class="ds-spider-cta" data-i18n="openCaseStudy">Open case study →</span>
-              </a>
-
-            </div>
+    <div class="data-wrap">
+      <section class="data-hero" aria-labelledby="hero-title">
+        <div>
+          <span class="data-eyebrow" data-i18n="eyebrow">Independent data case studies</span>
+          <h1 id="hero-title" data-i18n="heroTitle">Make the numbers tell a useful story.</h1>
+          <p class="data-hero-copy" data-i18n="heroCopy">I turn messy datasets into clear questions, reproducible analysis, and dashboards that make the next decision easier.</p>
+          <div class="data-hero-actions">
+            <a class="ds-btn ds-btn-primary" href="#case-studies" data-i18n="explore">Explore the case studies <span aria-hidden="true">↓</span></a>
+            <a class="ds-btn ds-btn-secondary" href="https://github.com/Esam-Haraz/Data-Analysis" target="_blank" rel="noopener noreferrer" data-i18n="github">View the GitHub repository <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         SECTION: WHAT I DO
-         ====================================================================== -->
-    <section class="ds-section" id="what-i-do" aria-labelledby="what-title">
-      <div class="ds-container">
-        <div class="ds-section-header">
-          <h2 class="ds-section-title" id="what-title" data-i18n="whatTitle">What I do</h2>
-          <p class="ds-section-desc" data-i18n="whatDesc">
-            Focused data preparation, querying, and reporting workflows built around clear business questions.
-          </p>
+        <div class="data-hero-visual" aria-label="Featured supply-chain dashboard preview">
+          <img src="./assets/projects/supply-chain/Excel_Dashboard.webp" alt="Supply chain shipment-delivery analysis dashboard in Excel" data-i18n-alt="heroImageAlt">
+          <div class="data-visual-caption"><span data-i18n="visualCaption">SUPPLY CHAIN / EXCEL</span><span>25K rows</span></div>
         </div>
+      </section>
 
-        <div class="ds-services-grid">
-          <article class="ds-node">
-            <div class="ds-node-header">
-              <span>Excel · Power BI · DAX</span>
-            </div>
-            <div class="ds-node-body">
-              <h3 style="font-size: var(--text-h3); margin-block-end: var(--space-2);" data-i18n="srv1Title">
-                Power BI &amp; Excel dashboards
-              </h3>
-              <p style="color: var(--ink-muted); font-size: var(--text-sm);" data-i18n="srv1Body">
-                Interactive dashboards with Pivot Tables, slicers, and DAX measures structured to track KPIs and compare operational segments clearly.
-              </p>
-            </div>
-          </article>
+      <section class="data-stats" aria-label="Portfolio overview">
+        <div class="data-stat"><strong>03</strong><span data-i18n="statStudies">detailed case studies</span></div>
+        <div class="data-stat"><strong>25,000</strong><span data-i18n="statShipments">shipments explored</span></div>
+        <div class="data-stat"><strong>SQL · BI</strong><span data-i18n="statTools">tools applied to real questions</span></div>
+      </section>
 
-          <article class="ds-node">
-            <div class="ds-node-header">
-              <span>PostgreSQL · SQL Server</span>
-            </div>
-            <div class="ds-node-body">
-              <h3 style="font-size: var(--text-h3); margin-block-end: var(--space-2);" data-i18n="srv2Title">
-                SQL analysis &amp; reporting
-              </h3>
-              <p style="color: var(--ink-muted); font-size: var(--text-sm);" data-i18n="srv2Body">
-                Relational queries using aggregations, conditional logic, and grouping to answer operational questions and verify spreadsheet totals.
-              </p>
-            </div>
-          </article>
-
-          <article class="ds-node">
-            <div class="ds-node-header">
-              <span>Power Query · CSV · Validation</span>
-            </div>
-            <div class="ds-node-body">
-              <h3 style="font-size: var(--text-h3); margin-block-end: var(--space-2);" data-i18n="srv3Title">
-                Data cleaning &amp; preparation
-              </h3>
-              <p style="color: var(--ink-muted); font-size: var(--text-sm);" data-i18n="srv3Body">
-                Auditing raw tables for duplicate keys, broken types, and zeroed columns before modeling, while documenting data limitations transparently.
-              </p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         SECTION: HOW I WORK (4-NODE CONNECTED PIPELINE WITH PORTS)
-         ====================================================================== -->
-    <section class="ds-section" id="how-i-work" aria-labelledby="how-title">
-      <div class="ds-container">
-        <div class="ds-section-header">
-          <h2 class="ds-section-title" id="how-title" data-i18n="howTitle">How I work</h2>
-          <p class="ds-section-desc" data-i18n="howDesc">
-            Every project follows a reproducible four-stage pipeline from raw table inspection to final visual reporting.
-          </p>
-        </div>
-
-        <div class="ds-pipeline-row">
-          <!-- Step 01 -->
-          <div class="ds-pipeline-step">
-            <span class="ds-port ds-port--out is-connected" aria-hidden="true"></span>
-            <div class="ds-step-top">
-              <span class="ds-step-badge">Step 01</span>
-              <span class="ds-step-pct">25%</span>
-            </div>
-            <div>
-              <h3 style="font-size: var(--text-h3); margin-block-end: var(--space-1);" data-i18n="step1Title">Raw data</h3>
-              <p style="font-size: var(--text-sm); color: var(--ink-muted);" data-i18n="step1Body">
-                Inspect source CSV files, row counts, data types, and primary key integrity before writing queries.
-              </p>
-            </div>
-            <div class="ds-step-meter">
-              <div class="ds-progress" aria-hidden="true">
-                <div class="ds-progress-fill" style="--progress: 0.25;"></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Connector 01 -> 02 -->
-          <div class="ds-pipeline-link" aria-hidden="true">
-            <svg class="ds-connector" data-scroll-fill data-connector-index="0" viewBox="0 0 34 24">
-              <line class="ds-connector-base" x1="0" y1="12" x2="34" y2="12"></line>
-              <line class="ds-connector-fill" x1="0" y1="12" x2="34" y2="12"></line>
-            </svg>
-          </div>
-
-          <!-- Step 02 -->
-          <div class="ds-pipeline-step">
-            <span class="ds-port ds-port--in is-connected" aria-hidden="true"></span>
-            <span class="ds-port ds-port--out is-connected" aria-hidden="true"></span>
-            <div class="ds-step-top">
-              <span class="ds-step-badge">Step 02</span>
-              <span class="ds-step-pct">50%</span>
-            </div>
-            <div>
-              <h3 style="font-size: var(--text-h3); margin-block-end: var(--space-1);" data-i18n="step2Title">Clean</h3>
-              <p style="font-size: var(--text-sm); color: var(--ink-muted);" data-i18n="step2Body">
-                Standardize fields in Excel or Power Query, resolve key issues, and record any unusable columns.
-              </p>
-            </div>
-            <div class="ds-step-meter">
-              <div class="ds-progress" aria-hidden="true">
-                <div class="ds-progress-fill" style="--progress: 0.50;"></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Connector 02 -> 03 -->
-          <div class="ds-pipeline-link" aria-hidden="true">
-            <svg class="ds-connector" data-scroll-fill data-connector-index="1" viewBox="0 0 34 24">
-              <line class="ds-connector-base" x1="0" y1="12" x2="34" y2="12"></line>
-              <line class="ds-connector-fill" x1="0" y1="12" x2="34" y2="12"></line>
-            </svg>
-          </div>
-
-          <!-- Step 03 -->
-          <div class="ds-pipeline-step">
-            <span class="ds-port ds-port--in is-connected" aria-hidden="true"></span>
-            <span class="ds-port ds-port--out is-connected" aria-hidden="true"></span>
-            <div class="ds-step-top">
-              <span class="ds-step-badge">Step 03</span>
-              <span class="ds-step-pct">75%</span>
-            </div>
-            <div>
-              <h3 style="font-size: var(--text-h3); margin-block-end: var(--space-1);" data-i18n="step3Title">Analyze</h3>
-              <p style="font-size: var(--text-sm); color: var(--ink-muted);" data-i18n="step3Body">
-                Run structured SQL queries and Pivot summaries to isolate patterns, segment differences, and outliers.
-              </p>
-            </div>
-            <div class="ds-step-meter">
-              <div class="ds-progress" aria-hidden="true">
-                <div class="ds-progress-fill" style="--progress: 0.75;"></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Connector 03 -> 04 -->
-          <div class="ds-pipeline-link" aria-hidden="true">
-            <svg class="ds-connector" data-scroll-fill data-connector-index="2" viewBox="0 0 34 24">
-              <line class="ds-connector-base" x1="0" y1="12" x2="34" y2="12"></line>
-              <line class="ds-connector-fill" x1="0" y1="12" x2="34" y2="12"></line>
-            </svg>
-          </div>
-
-          <!-- Step 04 -->
-          <div class="ds-pipeline-step">
-            <span class="ds-port ds-port--in is-connected" aria-hidden="true"></span>
-            <div class="ds-step-top">
-              <span class="ds-step-badge">Step 04</span>
-              <span class="ds-step-pct">100%</span>
-            </div>
-            <div>
-              <h3 style="font-size: var(--text-h3); margin-block-end: var(--space-1);" data-i18n="step4Title">Dashboard</h3>
-              <p style="font-size: var(--text-sm); color: var(--ink-muted);" data-i18n="step4Body">
-                Present verified findings in focused Excel or Power BI dashboards with interactive filters.
-              </p>
-            </div>
-            <div class="ds-step-meter">
-              <div class="ds-progress" aria-hidden="true">
-                <div class="ds-progress-fill" style="--progress: 1;"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Single Contact CTA (Bound to SITE_CONFIG.hubContactUrl -> Hub #contact) -->
-        <div style="margin-block-start: var(--space-6); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-4); background-color: var(--bg-surface); border: 1.5px solid var(--rule-strong); border-radius: var(--radius-lg); padding: var(--space-5);">
+      <section class="data-section" id="case-studies" aria-labelledby="case-title">
+        <div class="data-section-heading">
           <div>
-            <h3 style="font-size: var(--text-h3); margin-block-end: var(--space-1);" data-i18n="ctaBoxTitle">
-              Have a dataset or reporting workflow to discuss?
-            </h3>
-            <p style="font-size: var(--text-sm); color: var(--ink-muted);" data-i18n="ctaBoxDesc">
-              Reach out directly by email for data cleaning, SQL reporting, or dashboard projects.
-            </p>
+            <span class="data-label" data-i18n="sectionLabel">Selected work / 01—03</span>
+            <h2 class="data-heading" id="case-title" data-i18n="caseTitle">Three questions, three datasets.</h2>
           </div>
-          <a href="https://esam-haraz.github.io/hub/#contact" class="ds-btn ds-btn-primary" data-contact-cta data-i18n="ctaBoxBtn">
-            Contact Esam Haraz →
-          </a>
+          <p data-i18n="caseIntro">Each study follows the full path: inspect, clean, analyze, and communicate.</p>
         </div>
-      </div>
-    </section>
+
+        <article class="analysis-card analysis-card-featured">
+          <div class="featured-layout">
+            <a class="analysis-card-image" href="./assets/projects/supply-chain/" aria-label="Open the supply chain case study">
+              <img src="./assets/projects/supply-chain/Excel_Dashboard.webp" alt="Supply chain and shipment deliveries dashboard" loading="lazy" data-i18n-alt="supplyImageAlt">
+            </a>
+            <div class="analysis-card-body">
+              <div class="data-tag-row"><span class="data-tag" data-i18n="featuredTag">FEATURED CASE</span><span class="data-tag">Excel · PostgreSQL</span></div>
+              <h3 data-i18n="supplyTitle">Supply Chain &amp; Shipment Deliveries</h3>
+              <p data-i18n="supplyCopy">A 25,000-shipment analysis of delays, delivery partners, weather, and cost. Storm conditions show a 41.45% delay rate, compared with 16.02% in cold weather.</p>
+              <div class="data-card-actions">
+                <a class="ds-btn ds-btn-primary" href="./assets/projects/supply-chain/" data-i18n="readCase">Read the case study <span aria-hidden="true">→</span></a>
+                <a class="ds-btn ds-btn-secondary" href="https://github.com/Esam-Haraz/Supply-Chain---Shipment-Deliveries" target="_blank" rel="noopener noreferrer" data-i18n="repo">Project repository <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="analysis-grid" style="margin-block-start:1rem">
+          <article class="analysis-card">
+            <a class="analysis-card-image" href="./assets/projects/hr-attrition/" aria-label="Open the employee attrition case study">
+              <img src="./assets/projects/hr-attrition/PowerBi_Dashboard.webp" alt="Power BI employee attrition analysis dashboard" loading="lazy" data-i18n-alt="hrImageAlt">
+            </a>
+            <div class="analysis-card-body">
+              <div class="data-tag-row"><span class="data-tag">SQL · Excel · Power BI</span><span class="data-tag" data-i18n="hrDataset">1,470 employee records</span></div>
+              <h3 data-i18n="hrTitle">Employee Attrition &amp; Retention</h3>
+              <p data-i18n="hrCopy">Explore workforce patterns in a public sample dataset. Attrition is 31% among employees working overtime, versus 10% among those who do not.</p>
+              <div class="data-card-actions"><a class="ds-btn ds-btn-secondary" href="./assets/projects/hr-attrition/" data-i18n="readCase">Read the case study <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
+
+          <article class="analysis-card">
+            <a class="analysis-card-image" href="./assets/projects/pizza-sales/" aria-label="Open the pizza sales case study">
+              <img src="./assets/projects/pizza-sales/Power_Bi_Dashboard.webp" alt="Power BI pizza sales dashboard" loading="lazy" data-i18n-alt="pizzaImageAlt">
+            </a>
+            <div class="analysis-card-body">
+              <div class="data-tag-row"><span class="data-tag">Excel · SQL · Power BI</span><span class="data-tag">21,350 orders</span></div>
+              <h3 data-i18n="pizzaTitle">Pizza Sales Performance</h3>
+              <p data-i18n="pizzaCopy">A retail sales case study covering $817.86K in revenue and 49,574 pizzas, with a closer look at product mix and peak ordering periods.</p>
+              <div class="data-card-actions"><a class="ds-btn ds-btn-secondary" href="./assets/projects/pizza-sales/" data-i18n="readCase">Read the case study <span aria-hidden="true">→</span></a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="data-section" aria-labelledby="method-title">
+        <div class="data-section-heading">
+          <div><span class="data-label" data-i18n="methodLabel">A repeatable approach</span><h2 class="data-heading" id="method-title" data-i18n="methodTitle">From raw data to a decision.</h2></div>
+        </div>
+        <div class="data-process">
+          <article><h3 data-i18n="step1Title">Frame the question</h3><p data-i18n="step1Copy">Define the decision and the measures that can inform it.</p></article>
+          <article><h3 data-i18n="step2Title">Prepare the data</h3><p data-i18n="step2Copy">Inspect, clean, and document the dataset before analysis.</p></article>
+          <article><h3 data-i18n="step3Title">Find the signal</h3><p data-i18n="step3Copy">Use SQL, Excel, and Power BI to test patterns and comparisons.</p></article>
+          <article><h3 data-i18n="step4Title">Explain the result</h3><p data-i18n="step4Copy">Present the important findings, limits, and reproducible steps.</p></article>
+        </div>
+      </section>
+
+      <section class="data-section" id="contact" aria-labelledby="contact-title">
+        <div class="data-contact">
+          <div><span class="data-label" data-i18n="contactLabel">Have a data question?</span><h2 id="contact-title" data-i18n="contactTitle">Let’s make it easier to answer.</h2><p data-i18n="contactCopy">See the wider portfolio or get in touch about a project.</p></div>
+          <div class="data-hero-actions">
+            <a class="ds-btn ds-btn-primary" href="https://esam-haraz.github.io/hub/#contact" data-contact-cta data-i18n="contactButton">Contact me <span aria-hidden="true">→</span></a>
+            <a class="ds-btn ds-btn-secondary" href="https://esam-haraz.github.io/portfolio/" data-i18n="portfolioButton">View portfolio <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="data-footer">
+        <div class="data-footer-inner">
+          <span data-i18n="footer">Independent case studies by Esam Haraz.</span>
+          <nav class="data-footer-links" aria-label="Project links">
+            <a href="./assets/projects/supply-chain/" data-i18n="supplyTitle">Supply Chain &amp; Shipment Deliveries</a>
+            <a href="./assets/projects/hr-attrition/" data-i18n="hrTitle">Employee Attrition &amp; Retention</a>
+            <a href="./assets/projects/pizza-sales/" data-i18n="pizzaTitle">Pizza Sales Performance</a>
+          </nav>
+        </div>
+      </footer>
+    </div>
   </main>
 
-  <!-- Site Footer -->
-  <footer class="ds-footer">
-    <div class="ds-container">
-      <div class="ds-footer-grid">
-        <div>
-          <strong style="font-family: var(--font-display); font-size: 1.05rem;" data-i18n="brandName">Esam Haraz</strong>
-          <p style="font-size: var(--text-sm); color: var(--ink-muted); margin-block-start: var(--space-1);" data-i18n="footerTagline">
-            Data Analysis Portfolio · SQL, Excel &amp; Power BI
-          </p>
-        </div>
-
-        <div class="ds-footer-links">
-          <a href="./assets/projects/supply-chain/" class="ds-btn ds-btn-secondary" data-i18n="navSupplyChain">Supply Chain</a>
-          <a href="./assets/projects/hr-attrition/" class="ds-btn ds-btn-secondary" data-i18n="navHr">HR Attrition</a>
-          <a href="./assets/projects/pizza-sales/" class="ds-btn ds-btn-secondary" data-i18n="navPizza">Pizza Sales</a>
-          <a href="https://www.linkedin.com/in/esam-haraz-459925402" target="_blank" rel="noopener noreferrer" class="ds-btn ds-btn-secondary">LinkedIn ↗</a>
-          <a href="https://esam-haraz.github.io/hub/#contact" class="ds-btn ds-btn-secondary" data-contact-cta>esamv20@gmail.com</a>
-        </div>
-      </div>
-
-      <div class="ds-footer-bottom">
-        <span data-i18n="copyright">© 2026 Esam Haraz.</span>
-      </div>
-    </div>
-  </footer>
-
-  <!-- ==========================================================================
-       BILINGUAL DICTIONARY (EN & AR)
-       ========================================================================== -->
   <script>
     window.PAGE_I18N = {
       en: {
-        skipToMain: "Skip to main content",
-        brandName: "Esam Haraz",
-        practiceChip: "Practice projects · public Kaggle datasets",
-        heroTitle: "Data Analysis",
-        heroLead: "End-to-end data cleaning, SQL querying, and dashboard reporting across logistics, human resources, and retail operations. Select any connected node to inspect the full methodology, charts, and queries.",
-        p1Domain: "Logistics",
-        p1Title: "Supply Chain & Shipment Deliveries Analysis",
-        p1Stat: "Stormy weather: 41.45% delays vs 16.02% in cold weather",
-        p1Extra: "25,000 shipments evaluated across weather conditions, partner-vehicle pairs, delivery modes, and distance-to-cost scaling.",
-        p2Domain: "HR",
-        p2Title: "IBM HR Analytics: Employee Attrition & Performance",
-        p2Stat: "Overtime: 31% attrition vs 10% without overtime",
-        p2Extra: "1,470 employee records analyzed across overtime load, job roles, monthly income gaps, job satisfaction, and work-life balance.",
-        p3Domain: "Retail",
-        p3Title: "Pizza Sales Performance & Operations Analytics (2015)",
-        p3Stat: "$817.86K revenue · 21,350 orders",
-        p3Extra: "49,574 pizzas across 21,350 orders segmented by peak operating days, category share, pizza sizes, and top menu items.",
-        openCaseStudy: "Open case study →",
-        whatTitle: "What I do",
-        whatDesc: "Focused data preparation, querying, and reporting workflows built around clear business questions.",
-        srv1Title: "Power BI & Excel dashboards",
-        srv1Body: "Interactive dashboards with Pivot Tables, slicers, and DAX measures structured to track KPIs and compare operational segments clearly.",
-        srv2Title: "SQL analysis & reporting",
-        srv2Body: "Relational queries using aggregations, conditional logic, and grouping to answer operational questions and verify spreadsheet totals.",
-        srv3Title: "Data cleaning & preparation",
-        srv3Body: "Auditing raw tables for duplicate keys, broken types, and zeroed columns before modeling, while documenting data limitations transparently.",
-        howTitle: "How I work",
-        howDesc: "Every project follows a reproducible four-stage pipeline from raw table inspection to final visual reporting.",
-        step1Title: "Raw data",
-        step1Body: "Inspect source CSV files, row counts, data types, and primary key integrity before writing queries.",
-        step2Title: "Clean",
-        step2Body: "Standardize fields in Excel or Power Query, resolve key issues, and record any unusable columns.",
-        step3Title: "Analyze",
-        step3Body: "Run structured SQL queries and Pivot summaries to isolate patterns, segment differences, and outliers.",
-        step4Title: "Dashboard",
-        step4Body: "Present verified findings in focused Excel or Power BI dashboards with interactive filters.",
-        ctaBoxTitle: "Have a dataset or reporting workflow to discuss?",
-        ctaBoxDesc: "Reach out directly by email for data cleaning, SQL reporting, or dashboard projects.",
-        ctaBoxBtn: "Contact Esam Haraz →",
-        footerTagline: "Data Analysis Portfolio · SQL, Excel & Power BI",
-        navSupplyChain: "Supply Chain",
-        navHr: "HR Attrition",
-        navPizza: "Pizza Sales",
-        copyright: "© 2026 Esam Haraz."
+        skip:"Skip to main content", brand:"Data", eyebrow:"Independent data case studies",
+        heroTitle:"Make the numbers tell a useful story.",
+        heroCopy:"I turn messy datasets into clear questions, reproducible analysis, and dashboards that make the next decision easier.",
+        explore:"Explore the case studies ↓", github:"View the GitHub repository ↗",
+        heroImageAlt:"Supply chain shipment-delivery analysis dashboard in Excel", visualCaption:"SUPPLY CHAIN / EXCEL",
+        statStudies:"detailed case studies", statShipments:"shipments explored", statTools:"tools applied to real questions",
+        sectionLabel:"Selected work / 01—03", caseTitle:"Three questions, three datasets.",
+        caseIntro:"Each study follows the full path: inspect, clean, analyze, and communicate.",
+        featuredTag:"FEATURED CASE", supplyTitle:"Supply Chain & Shipment Deliveries",
+        supplyCopy:"A 25,000-shipment analysis of delays, delivery partners, weather, and cost. Storm conditions show a 41.45% delay rate, compared with 16.02% in cold weather.",
+        readCase:"Read the case study →", repo:"Project repository ↗", supplyImageAlt:"Supply chain and shipment deliveries dashboard",
+        hrDataset:"1,470 employee records", hrTitle:"Employee Attrition & Retention",
+        hrCopy:"Explore workforce patterns in a public sample dataset. Attrition is 31% among employees working overtime, versus 10% among those who do not.",
+        hrImageAlt:"Power BI employee attrition analysis dashboard", pizzaTitle:"Pizza Sales Performance",
+        pizzaCopy:"A retail sales case study covering $817.86K in revenue and 49,574 pizzas, with a closer look at product mix and peak ordering periods.",
+        pizzaImageAlt:"Power BI pizza sales dashboard", methodLabel:"A repeatable approach", methodTitle:"From raw data to a decision.",
+        step1Title:"Frame the question", step1Copy:"Define the decision and the measures that can inform it.",
+        step2Title:"Prepare the data", step2Copy:"Inspect, clean, and document the dataset before analysis.",
+        step3Title:"Find the signal", step3Copy:"Use SQL, Excel, and Power BI to test patterns and comparisons.",
+        step4Title:"Explain the result", step4Copy:"Present the important findings, limits, and reproducible steps.",
+        contactLabel:"Have a data question?", contactTitle:"Let’s make it easier to answer.",
+        contactCopy:"See the wider portfolio or get in touch about a project.",
+        contactButton:"Contact me →", portfolioButton:"View portfolio ↗", footer:"Independent case studies by Esam Haraz."
       },
       ar: {
-        skipToMain: "تخطي إلى المحتوى الرئيسي",
-        brandName: "عصام حراز",
-        practiceChip: "مشاريع تدريبية · مجموعات بيانات عامة من Kaggle",
-        heroTitle: "تحليل البيانات",
-        heroLead: "تنظيف البيانات واستعلامات SQL وبناء لوحات المعلومات التفاعلية عبر مجالات الإمداد والموارد البشرية ومبيعات التجزئة. اختر أي عقدة متصلة لاستعراض المنهجية والنتائج والاستعلامات كاملة.",
-        p1Domain: "الخدمات اللوجستية",
-        p1Title: "تحليل سلاسل الإمداد وتسليم الشحنات",
-        p1Stat: "الطقس العاصف: 41.45% تأخير مقابل 16.02% في الطقس البارد",
-        p1Extra: "تحليل 25,000 شحنة عبر حالات الطقس، وشركاء التوصيل والمركبات، وأوضاع الشحن، والعلاقة الخطية بين المسافة والتكلفة.",
-        p2Domain: "الموارد البشرية",
-        p2Title: "تحليل بيانات الموارد البشرية: التسرب الوظيفي والأداء",
-        p2Stat: "العمل الإضافي: 31% تسرب وظيفي مقابل 10% بدون عمل إضافي",
-        p2Extra: "دراسة سجلات 1,470 موظفاً لتحليل تأثير العمل الإضافي، والمسميات الوظيفية، وفجوة الدخل الشهري، والرضا الوظيفي والتوازن بين العمل والحياة.",
-        p3Domain: "التجزئة",
-        p3Title: "تحليل أداء مبيعات البيتزا والعمليات التشغيلية (2015)",
-        p3Stat: "817.86 ألف دولار إيرادات · 21,350 طلب",
-        p3Extra: "تحليل 49,574 قطعة بيتزا عبر 21,350 طلباً لتحديد أيام الذروة، وحصة الفئات والأحجام، والأصناف الأعلى والأقل إيراداً.",
-        openCaseStudy: "فتح دراسة الحالة ←",
-        whatTitle: "ما أقدمه",
-        whatDesc: "تجهيز البيانات وتحليلها وبناء تقارير واضحة للإجابة عن أسئلة العمل التشغيلية.",
-        srv1Title: "لوحات معلومات Power BI و Excel",
-        srv1Body: "لوحات تفاعلية باستخدام Pivot Tables وعوامل التصفية (Slicers) ومعادلات DAX لمتابعة المؤشرات الرئيسية ومقارنة الشرائح التشغيلية بوضوح.",
-        srv2Title: "تحليل وتقارير SQL",
-        srv2Body: "كتابة استعلامات تحليلية في PostgreSQL و SQL Server للتجميع والتصنيف واستخراج المؤشرات والتحقق من دقة نتائج الجداول.",
-        srv3Title: "تنظيف البيانات وتجهيزها",
-        srv3Body: "فحص الجداول الخام لمعالجة المفاتيح المكررة وتوحيد الصيغ ورصد الأعمدة الفارغة أو الصفرية وتوثيق قيود البيانات بشفافية قبل التحليل.",
-        howTitle: "منهجية العمل",
-        howDesc: "يتبع كل مشروع مساراً واضحاً من أربع مراحل متسلسلة بدءاً من فحص البيانات الخام وحتى لوحة المعلومات النهائية.",
-        step1Title: "البيانات الخام",
-        step1Body: "فحص ملفات CSV المصدرية وعدد الصفوف وأنواع البيانات وسلامة المفاتيح الأساسية قبل كتابة الاستعلامات.",
-        step2Title: "التنظيف",
-        step2Body: "توحيد الحقول في Excel أو Power Query، ومعالجة مشكلات المفاتيح، وتوثيق أي أعمدة غير صالحة للاستخدام.",
-        step3Title: "التحليل",
-        step3Body: "تنفيذ استعلامات SQL وجداول Pivot لاستخلاص الأنماط والفروقات بين الشرائح والقيم الشاذة.",
-        step4Title: "لوحة المعلومات",
-        step4Body: "عرض النتائج الموثقة في لوحات Excel أو Power BI مركزة مع فلاتر تفاعلية.",
-        ctaBoxTitle: "هل لديك بيانات أو تقرير ترغب في مناقشته؟",
-        ctaBoxDesc: "تواصل مباشرة عبر البريد الإلكتروني لمشاريع تنظيف البيانات أو تقارير SQL أو لوحات المعلومات.",
-        ctaBoxBtn: "تواصل مع عصام حراز ←",
-        footerTagline: "معرض أعمال تحليل البيانات · SQL و Excel و Power BI",
-        navSupplyChain: "سلاسل الإمداد",
-        navHr: "التسرب الوظيفي",
-        navPizza: "مبيعات البيتزا",
-        copyright: "© 2026 عصام حراز."
+        skip:"تخطَّ إلى المحتوى الرئيسي", brand:"تحليل البيانات", eyebrow:"دراسات مستقلة في تحليل البيانات",
+        heroTitle:"حوّل الأرقام إلى قصة مفيدة.",
+        heroCopy:"أحوّل مجموعات البيانات المعقدة إلى أسئلة واضحة، وتحليل يمكن تكراره، ولوحات تساعد على اتخاذ القرار التالي.",
+        explore:"استكشف دراسات الحالة ↓", github:"شاهد المستودع على GitHub ↗",
+        heroImageAlt:"لوحة Excel لتحليل سلسلة الإمداد والتسليمات", visualCaption:"سلسلة الإمداد / EXCEL",
+        statStudies:"دراسات حالة مفصلة", statShipments:"شحنة تم تحليلها", statTools:"أدوات للإجابة عن أسئلة عملية",
+        sectionLabel:"أعمال مختارة / 01—03", caseTitle:"ثلاثة أسئلة وثلاث مجموعات بيانات.",
+        caseIntro:"كل دراسة تمر بالمراحل كاملة: الفحص، والتنظيف، والتحليل، ثم عرض النتائج.",
+        featuredTag:"دراسة مميزة", supplyTitle:"سلسلة الإمداد وتسليم الشحنات",
+        supplyCopy:"تحليل 25,000 شحنة لفهم التأخيرات وشركاء التسليم والطقس والتكلفة. بلغ معدل التأخير في العواصف 41.45% مقابل 16.02% في الطقس البارد.",
+        readCase:"اقرأ دراسة الحالة ←", repo:"مستودع المشروع ↗", supplyImageAlt:"لوحة تحليل سلسلة الإمداد وتسليم الشحنات",
+        hrDataset:"1,470 سجلًا للموظفين", hrTitle:"تسرب الموظفين والاحتفاظ بهم",
+        hrCopy:"استكشاف أنماط القوى العاملة في مجموعة بيانات عامة. بلغ التسرب 31% بين العاملين لساعات إضافية، مقابل 10% لدى غير العاملين بها.",
+        hrImageAlt:"لوحة Power BI لتحليل تسرب الموظفين", pizzaTitle:"أداء مبيعات البيتزا",
+        pizzaCopy:"دراسة لمبيعات التجزئة بإيرادات بلغت 817.86 ألف دولار و49,574 بيتزا، مع تحليل مزيج المنتجات وفترات ذروة الطلب.",
+        pizzaImageAlt:"لوحة Power BI لمبيعات البيتزا", methodLabel:"منهجية قابلة للتكرار", methodTitle:"من البيانات الخام إلى القرار.",
+        step1Title:"تحديد السؤال", step1Copy:"تحديد القرار والمقاييس التي تساعد على الإجابة عنه.",
+        step2Title:"إعداد البيانات", step2Copy:"فحص مجموعة البيانات وتنظيفها وتوثيقها قبل التحليل.",
+        step3Title:"اكتشاف الأنماط", step3Copy:"استخدام SQL وExcel وPower BI لاختبار الأنماط والمقارنات.",
+        step4Title:"شرح النتيجة", step4Copy:"عرض أهم النتائج والقيود والخطوات القابلة لإعادة التنفيذ.",
+        contactLabel:"لديك سؤال عن البيانات؟", contactTitle:"لنجعل الإجابة أوضح.",
+        contactCopy:"تصفّح بقية الأعمال أو تواصل بخصوص مشروع.",
+        contactButton:"تواصل معي ←", portfolioButton:"شاهد معرض الأعمال ↗", footer:"دراسات تحليل مستقلة — عصام حراز."
       }
     };
   </script>

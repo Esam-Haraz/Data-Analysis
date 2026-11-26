@@ -1,0 +1,27 @@
+/* The highlight and its soft halo share exactly the same SVG path and timing. */
+.data-ribbon-bg .data-ribbon-group path {
+  stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;
+  shape-rendering:geometricPrecision;
+}
+.data-ribbon-bg .data-ribbon-group>path:nth-child(-n+2) {
+  stroke-dasharray:180 1800;animation:data-neon-travel 14s linear infinite;
+}
+.data-ribbon-bg .data-ribbon-group>.data-ribbon-halo {
+  stroke-width:8;opacity:.1;filter:blur(5px);
+}
+.data-ribbon-bg .data-ribbon-group>path:nth-child(2) {
+  filter:drop-shadow(0 0 2px color-mix(in srgb,var(--ribbon-one) 25%,transparent));
+}
+.data-ribbon-bg .data-ribbon-group-alt>path:nth-child(-n+2) {
+  animation-duration:18s;animation-delay:-8s;
+}
+@keyframes data-neon-travel {from{stroke-dashoffset:0}to{stroke-dashoffset:-1980}}
+@media (hover:none),(pointer:coarse) {
+  .data-ribbon-bg .data-ribbon-group>path:nth-child(-n+2) {animation-duration:22s}
+}
+.data-tab-hidden .data-ribbon-bg path {animation-play-state:paused!important}
+.data-static .data-ribbon-bg path {animation:none;stroke-dasharray:none;filter:none}
+@media (prefers-reduced-motion:reduce) {
+  .data-ribbon-bg .data-ribbon-group path {animation:none!important;stroke-dasharray:none;filter:none}
+  .data-ribbon-bg .data-ribbon-group>.data-ribbon-halo {display:none}
+}
