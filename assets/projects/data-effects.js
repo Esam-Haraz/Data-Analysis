@@ -138,7 +138,8 @@
   fine.addEventListener("change",reset);
 
   // The core records the raw ratio; this presentation eases the visible top line.
-  let progressFrame=0,shown=0,wanted=0,progressTime=0;
+  const progressBar = document.querySelector(".ds-top-progress-fill,.ds-mobile-progress-fill");
+    let progressFrame=0,shown=0,wanted=0,progressTime=0;
   function updateRail() {
     document.querySelectorAll(".ds-rail-node").forEach(link=>{
       if(link.classList.contains("is-active"))link.setAttribute("aria-current","location");
@@ -152,16 +153,23 @@
     progressTime=time;
     shown+=(wanted-shown)*(1-Math.exp(-dt/100));
     if(Math.abs(wanted-shown)<.001)shown=wanted;
-    root.style.setProperty("--data-progress",shown.toFixed(4));
+    progressBar?.style.setProperty("--data-progress",shown.toFixed(4));
     updateRail();
     if(shown!==wanted)progressFrame=requestAnimationFrame(easeProgress);
     else progressTime=0;
   }
   function readProgress() {
+    // On touchscreens the core already updates the line once per frame.
+    if (!fine.matches || innerWidth <= 800) {
+      if (progressFrame) cancelAnimationFrame(progressFrame);
+      progressFrame = 0;
+      progressBar?.style.removeProperty("--data-progress");
+      return;
+    }
     const height=Math.max(root.scrollHeight-innerHeight,0);
     wanted=height?Math.max(0,Math.min(1,scrollY/height)):0;
     if(reduce.matches) {
-      shown=wanted;root.style.setProperty("--data-progress",shown.toFixed(4));
+      shown=wanted;progressBar?.style.setProperty("--data-progress",shown.toFixed(4));
       requestAnimationFrame(updateRail);
     } else if(!progressFrame)progressFrame=requestAnimationFrame(easeProgress);
   }
