@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#f7f4fa">
+  <meta name="theme-color" content="#f8f8f2">
   <base href="/Data-Analysis/">
   <title>404 — Page Not Found | Data Analysis — Esam Haraz</title>
-  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="assets/projects/ds.css">
@@ -20,12 +20,14 @@
     try{const theme=localStorage.getItem("esam_ds_theme_v1");document.documentElement.dataset.theme=theme==="dark"||theme==="light"?theme:(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");}catch(_){}
   </script>
   <script src="assets/projects/ds.js" defer></script>
+<link rel="stylesheet" href="./assets/edition.css">
+<script defer src="./assets/edition.js"></script>
 </head>
 <body>
   <a class="ds-skip-link" href="#main-content" data-i18n="skip">Skip to main content</a>
   <div class="ds-curtain" id="ds-curtain" aria-hidden="true"><div class="ds-curtain-layer ds-curtain-outer" id="ds-curtain-outer"></div><div class="ds-curtain-layer ds-curtain-inner" id="ds-curtain-inner"><span class="ds-curtain-sub" id="ds-curtain-sub">Switching language</span><span class="ds-curtain-label" id="ds-curtain-label">Data Analysis</span></div></div>
   <header class="ds-header">
-    <a class="ds-brand" href="./"><span class="ds-brand-mark" aria-hidden="true"></span><span data-i18n="brand">Data Analysis</span></a>
+    <a class="ds-brand" href="./"><span class="ds-brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" width="100%" height="100%" aria-hidden="true"><path d="M10 36V26h6v10zm11 0V20h6v16zm11 0V13h6v23z" fill="currentColor"/><path d="m10 19 10-7 6 1 11-6" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></span><span data-i18n="brand">Data Analysis</span></a>
     <nav class="ds-mini-graph" id="ds-mini-graph" aria-label="Navigate the four sites">
       <a class="ds-mini-node" href="https://esam-haraz.github.io/hub/">Services Hub</a>
       <a class="ds-mini-node" href="https://esam-haraz.github.io/Desktop-Tools/">Desktop Tools</a>

@@ -3,22 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#14111C">
+  <meta name="theme-color" content="#f8f8f2">
   <title>Data Analysis Case Studies — Esam Haraz</title>
   <meta name="description" content="Practical data analysis case studies in supply chain logistics, employee attrition, and pizza sales, using SQL, Excel, and Power BI.">
   <link rel="canonical" href="https://esam-haraz.github.io/Data-Analysis/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Data Analysis Case Studies — Esam Haraz">
   <meta property="og:description" content="From raw datasets to clear findings: explore practical analytics projects in logistics, people, and retail.">
-  <meta property="og:image" content="https://esam-haraz.github.io/Data-Analysis/assets/og-cover.png">
   <meta property="og:url" content="https://esam-haraz.github.io/Data-Analysis/">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='16' fill='%2314111C' stroke='%23B59ADC' stroke-width='3'/%3E%3Cpath d='M16 44V32h8v12m5 0V22h8v22m5 0V14h8v30' fill='none' stroke='%23C1ADE9' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <meta property="og:image" content="https://esam-haraz.github.io/Data-Analysis/assets/og-cover.png?v=5e94aae5db">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Esam Haraz — Data analysis case studies in logistics, HR and sales">
+  <meta name="twitter:image" content="https://esam-haraz.github.io/Data-Analysis/assets/og-cover.png?v=5e94aae5db">
+  <meta name="twitter:image:alt" content="Esam Haraz — Data analysis case studies in logistics, HR and sales">
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/projects/ds.css">
   <script src="./assets/projects/ds.js" defer></script>
+<link rel="stylesheet" href="./assets/edition.css">
+<script defer src="./assets/edition.js"></script>
 </head>
 <body>
   <a class="ds-skip-link" href="#main-content" data-i18n="skip">Skip to main content</a>
@@ -33,7 +41,7 @@
 
   <header class="ds-header">
     <a href="./" class="ds-brand" aria-label="Data Analysis home">
-      <span class="ds-brand-mark" aria-hidden="true"></span>
+      <span class="ds-brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" width="100%" height="100%" aria-hidden="true"><path d="M10 36V26h6v10zm11 0V20h6v16zm11 0V13h6v23z" fill="currentColor"/><path d="m10 19 10-7 6 1 11-6" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></span>
       <span>Fieldnotes<span aria-hidden="true"> / </span><span data-i18n="brand">Data</span></span>
     </a>
     <nav class="ds-mini-graph" id="ds-mini-graph" aria-label="Site network">
@@ -55,29 +63,16 @@
 
   <main id="main-content">
     <div class="data-wrap">
-      <section class="data-hero" aria-labelledby="hero-title">
-        <div>
-          <span class="data-eyebrow" data-i18n="eyebrow">Independent data case studies</span>
-          <h1 id="hero-title" data-i18n="heroTitle">Make the numbers tell a useful story.</h1>
-          <p class="data-hero-copy" data-i18n="heroCopy">I turn messy datasets into clear questions, reproducible analysis, and dashboards that make the next decision easier.</p>
-          <div class="data-hero-actions">
-            <a class="ds-btn ds-btn-primary" href="#case-studies" data-i18n="explore">Explore the case studies <span aria-hidden="true">↓</span></a>
-            <a class="ds-btn ds-btn-secondary" href="https://github.com/Esam-Haraz/Data-Analysis" target="_blank" rel="noopener noreferrer" data-i18n="github">View the GitHub repository <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-        <div class="data-hero-visual" aria-label="Featured supply-chain dashboard preview">
-          <img src="./assets/projects/supply-chain/Excel_Dashboard.webp" alt="Supply chain shipment-delivery analysis dashboard in Excel" data-i18n-alt="heroImageAlt">
-          <div class="data-visual-caption"><span data-i18n="visualCaption">SUPPLY CHAIN / EXCEL</span><span>25K rows</span></div>
-        </div>
-      </section>
-
-      <section class="data-stats" aria-label="Portfolio overview">
-        <div class="data-stat"><strong>03</strong><span data-i18n="statStudies">detailed case studies</span></div>
-        <div class="data-stat"><strong>25,000</strong><span data-i18n="statShipments">shipments explored</span></div>
-        <div class="data-stat"><strong>SQL · BI</strong><span data-i18n="statTools">tools applied to real questions</span></div>
-      </section>
-
-      <section class="data-section" id="case-studies" aria-labelledby="case-title">
+      <section class="front journal">
+<div class="mast"><span>SQL &nbsp; / &nbsp; EXCEL &nbsp; / &nbsp; POWER BI</span><span><span class="eng">CASE STUDIES</span><span class="ara" lang="ar">دراسات حالة</span> &nbsp; 01–03</span></div>
+<h1><span class="eng">Data Analysis</span><span class="ara" lang="ar">تحليل البيانات</span></h1>
+<div class="feature"><div><div class="stamp"><span class="eng">Featured study &nbsp; / &nbsp; Supply chain</span><span class="ara" lang="ar">دراسة مختارة &nbsp; / &nbsp; سلاسل الإمداد</span></div>
+<h2><span class="eng">What slows a shipment down?</span><span class="ara" lang="ar">ما الذي يؤخّر وصول الشحنات؟</span></h2>
+<p><span class="eng">Across 25,000 shipments, delays were over twice as common in storms as in cold weather. Explore how weather, carriers and distance shaped delivery times.</span><span class="ara" lang="ar">من بين 25 ألف شحنة، زادت نسبة التأخير في العواصف عن ضعف نسبتها في الطقس البارد. استكشف علاقة الطقس وشركات الشحن والمسافة بمواعيد التسليم.</span></p>
+<div class="links"><a class="go" href="./assets/projects/supply-chain/index.html"><span class="eng">Read the study</span><span class="ara" lang="ar">اقرأ الدراسة</span> ↗</a><a href="#case-studies"><span class="eng">All studies</span><span class="ara" lang="ar">كل الدراسات</span> ↓</a></div></div>
+<figure><figcaption><span class="eng">Shipment delay rate</span><span class="ara" lang="ar">نسبة تأخر الشحنات</span> <button aria-pressed="false"><span class="eng">Table</span><span class="ara" lang="ar">جدول</span> ⇄</button></figcaption>
+<div class="bars"><div><b><span class="eng">Stormy</span><span class="ara" lang="ar">عاصف</span></b><span style="--value:82.9%"></span><strong dir="ltr">41.45%</strong></div><div><b><span class="eng">Overall</span><span class="ara" lang="ar">الإجمالي</span></b><span style="--value:53.36%"></span><strong dir="ltr">26.68%</strong></div><div><b><span class="eng">Cold</span><span class="ara" lang="ar">بارد</span></b><span style="--value:32.04%"></span><strong dir="ltr">16.02%</strong></div></div><small><span class="eng">Source · Shipment Deliveries dataset</span><span class="ara" lang="ar">المصدر · بيانات تسليم الشحنات</span></small></figure></div></section>
+<section class="data-section" id="case-studies" aria-labelledby="case-title">
         <div class="data-section-heading">
           <div>
             <span class="data-label" data-i18n="sectionLabel">Selected work / 01—03</span>
@@ -88,7 +83,7 @@
 
         <article class="analysis-card analysis-card-featured">
           <div class="featured-layout">
-            <a class="analysis-card-image" href="./assets/projects/supply-chain/" aria-label="Open the supply chain case study">
+            <a class="analysis-card-image" href="./assets/projects/supply-chain/index.html" aria-label="Open the supply chain case study">
               <img src="./assets/projects/supply-chain/Excel_Dashboard.webp" alt="Supply chain and shipment deliveries dashboard" loading="lazy" data-i18n-alt="supplyImageAlt">
             </a>
             <div class="analysis-card-body">
@@ -96,7 +91,7 @@
               <h3 data-i18n="supplyTitle">Supply Chain &amp; Shipment Deliveries</h3>
               <p data-i18n="supplyCopy">A 25,000-shipment analysis of delays, delivery partners, weather, and cost. Storm conditions show a 41.45% delay rate, compared with 16.02% in cold weather.</p>
               <div class="data-card-actions">
-                <a class="ds-btn ds-btn-primary" href="./assets/projects/supply-chain/" data-i18n="readCase">Read the case study <span aria-hidden="true">→</span></a>
+                <a class="ds-btn ds-btn-primary" href="./assets/projects/supply-chain/index.html" data-i18n="readCase">Read the case study <span aria-hidden="true">→</span></a>
                 <a class="ds-btn ds-btn-secondary" href="https://github.com/Esam-Haraz/Supply-Chain---Shipment-Deliveries" target="_blank" rel="noopener noreferrer" data-i18n="repo">Project repository <span aria-hidden="true">↗</span></a>
               </div>
             </div>
@@ -105,26 +100,26 @@
 
         <div class="analysis-grid" style="margin-block-start:1rem">
           <article class="analysis-card">
-            <a class="analysis-card-image" href="./assets/projects/hr-attrition/" aria-label="Open the employee attrition case study">
+            <a class="analysis-card-image" href="./assets/projects/hr-attrition/index.html" aria-label="Open the employee attrition case study">
               <img src="./assets/projects/hr-attrition/PowerBi_Dashboard.webp" alt="Power BI employee attrition analysis dashboard" loading="lazy" data-i18n-alt="hrImageAlt">
             </a>
             <div class="analysis-card-body">
               <div class="data-tag-row"><span class="data-tag">SQL · Excel · Power BI</span><span class="data-tag" data-i18n="hrDataset">1,470 employee records</span></div>
               <h3 data-i18n="hrTitle">Employee Attrition &amp; Retention</h3>
               <p data-i18n="hrCopy">Explore workforce patterns in a public sample dataset. Attrition is 31% among employees working overtime, versus 10% among those who do not.</p>
-              <div class="data-card-actions"><a class="ds-btn ds-btn-secondary" href="./assets/projects/hr-attrition/" data-i18n="readCase">Read the case study <span aria-hidden="true">→</span></a></div>
+              <div class="data-card-actions"><a class="ds-btn ds-btn-secondary" href="./assets/projects/hr-attrition/index.html" data-i18n="readCase">Read the case study <span aria-hidden="true">→</span></a></div>
             </div>
           </article>
 
           <article class="analysis-card">
-            <a class="analysis-card-image" href="./assets/projects/pizza-sales/" aria-label="Open the pizza sales case study">
+            <a class="analysis-card-image" href="./assets/projects/pizza-sales/index.html" aria-label="Open the pizza sales case study">
               <img src="./assets/projects/pizza-sales/Power_Bi_Dashboard.webp" alt="Power BI pizza sales dashboard" loading="lazy" data-i18n-alt="pizzaImageAlt">
             </a>
             <div class="analysis-card-body">
               <div class="data-tag-row"><span class="data-tag">Excel · SQL · Power BI</span><span class="data-tag">21,350 orders</span></div>
               <h3 data-i18n="pizzaTitle">Pizza Sales Performance</h3>
               <p data-i18n="pizzaCopy">A retail sales case study covering $817.86K in revenue and 49,574 pizzas, with a closer look at product mix and peak ordering periods.</p>
-              <div class="data-card-actions"><a class="ds-btn ds-btn-secondary" href="./assets/projects/pizza-sales/" data-i18n="readCase">Read the case study <span aria-hidden="true">→</span></a></div>
+              <div class="data-card-actions"><a class="ds-btn ds-btn-secondary" href="./assets/projects/pizza-sales/index.html" data-i18n="readCase">Read the case study <span aria-hidden="true">→</span></a></div>
             </div>
           </article>
         </div>
@@ -156,9 +151,9 @@
         <div class="data-footer-inner">
           <span data-i18n="footer">Independent case studies by Esam Haraz.</span>
           <nav class="data-footer-links" aria-label="Project links">
-            <a href="./assets/projects/supply-chain/" data-i18n="supplyTitle">Supply Chain &amp; Shipment Deliveries</a>
-            <a href="./assets/projects/hr-attrition/" data-i18n="hrTitle">Employee Attrition &amp; Retention</a>
-            <a href="./assets/projects/pizza-sales/" data-i18n="pizzaTitle">Pizza Sales Performance</a>
+            <a href="./assets/projects/supply-chain/index.html" data-i18n="supplyTitle">Supply Chain &amp; Shipment Deliveries</a>
+            <a href="./assets/projects/hr-attrition/index.html" data-i18n="hrTitle">Employee Attrition &amp; Retention</a>
+            <a href="./assets/projects/pizza-sales/index.html" data-i18n="pizzaTitle">Pizza Sales Performance</a>
           </nav>
         </div>
       </footer>
